@@ -1,0 +1,5 @@
+{
+  "name": "PT Growth Tracker",
+  "description": "A comprehensive web application for managing Precision Teaching interventions. It includes a probe sheet generator to create randomized worksheets and a growth chart generator to visualize student progress on a Standard Celeration Chart (SCC).",
+  "requestFramePermissions": []
+}
